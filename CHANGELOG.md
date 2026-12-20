@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.20.0] - 2026-12-20
+
+- `OPCOES.md`: tabela "Navegação no celular: qual usar" (8 tipos, quando usar e o cuidado) e "Onde buscar referências e peças" (Mobbin, Godly, React Bits, shadcn/ui, Lucide e oacervo.app).
+
 ## [1.19.0] - 2026-12-19
 
 - Prompt, passo 4: montar em cinza antes de colorir e regras para painéis (número em um lugar só, ação perto do que afeta, botão com contexto, lista no lugar de rosca com muitas categorias).

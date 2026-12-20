@@ -153,7 +153,33 @@ Cada campo a mais é um motivo para desistir. Em vez do formulário longo de sem
 | Carregamento | título que se escreve |
 | Teclado | atalho de busca, setas no carrossel |
 
-Referência visitada: [oacervo.app](https://oacervo.app/), acervo de templates e componentes animados, com licença própria.
+**Navegação no celular: qual usar**
+
+Primeiro escolha o tipo, pelo que a pessoa precisa fazer; depois o acabamento, nos padrões numerados do passo 5.8 do prompt.
+
+| Tipo | Quando usar | Cuidado |
+|---|---|---|
+| Barra de abas | 3 a 5 áreas principais, trocadas o tempo todo | rótulo junto do ícone; não use a barra chapada padrão sem decisão |
+| Barra com botão central | há uma ação principal (criar, registrar, comprar) entre as abas | o botão do meio faz uma coisa só, e o nome diz qual |
+| Botão flutuante | uma ação principal que precisa estar sempre à mão | não cubra conteúdo; se abrir várias ações, poucas e com rótulo |
+| Painel inferior | ações sobre o item tocado (editar, compartilhar, excluir) | a ação perigosa separada e com confirmação; fecha ao arrastar e também por botão |
+| Três pontinhos | ações secundárias, usadas de vez em quando | nunca esconda ali a ação principal |
+| Menu lateral (gaveta) | muitas áreas, usadas com pouca frequência | o que fica escondido é pouco usado; o essencial vai para a barra |
+| Coluna fina de ícones | tablet e computador, ou celular deitado | em tela estreita ocupa espaço demais; ícones precisam de nome acessível |
+| Grade de atalhos | tela inicial com várias funções do mesmo peso | agrupe e limite; uma grade enorme vira uma lista sem ordem |
+
+**Onde buscar referências e peças**
+
+| Site | Para que serve |
+|---|---|
+| [Mobbin](https://mobbin.com) | ver como apps e sites reais resolvem telas e fluxos (cadastro, pagamento, primeiro acesso) |
+| [Godly](https://godly.website) | galeria de sites para treinar o olhar em layout, letras e movimento |
+| [React Bits](https://reactbits.dev) | animações e efeitos prontos para React |
+| [shadcn/ui](https://ui.shadcn.com) | componentes acessíveis que você copia para o projeto e ajusta |
+| [Lucide](https://lucide.dev) | ícones abertos, todos com o mesmo traço |
+| [oacervo.app](https://oacervo.app/) | acervo de templates e componentes animados, com licença própria |
+
+Antes de usar, confira em cada site o preço e a licença, que mudam. Use a referência para entender a solução, sem copiar a tela, o texto ou a marca de ninguém. Peça pronta também precisa passar pelos tokens do seu projeto, senão vira outra cara genérica.
 
 ## 5. Estilos visuais
 
