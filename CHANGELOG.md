@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.21.0] - 2026-12-23
+
+- `OPCOES.md`: opção "Vídeo que anda com o scroll", com quando usar, cuidados e a skill scroll-video como referência.
+
 ## [1.20.0] - 2026-12-20
 
 - `OPCOES.md`: tabela "Navegação no celular: qual usar" (8 tipos, quando usar e o cuidado) e "Onde buscar referências e peças" (Mobbin, Godly, React Bits, shadcn/ui, Lucide e oacervo.app).

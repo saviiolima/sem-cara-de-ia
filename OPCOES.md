@@ -116,6 +116,16 @@ Cada campo a mais é um motivo para desistir. Em vez do formulário longo de sem
 - Em qualquer um: diga o que acontece depois ("respondemos em até 1 dia útil") e confirme o envio na tela. Quem escolheu a mensagem pronta precisa saber que ainda falta apertar enviar no aplicativo.
 - Dá para **medir**: compare quantas pessoas chegam ao contato antes e depois da troca, no mesmo período. Não prometa um percentual antes de medir no seu site.
 
+**Vídeo que anda com o scroll** (um efeito forte; no máximo um por página)
+
+O vídeo fica preso na tela e avança conforme a pessoa rola. Vale quando ele mostra o que o texto não mostra: o tour de um imóvel, um carro, um produto físico girando.
+- [ ] Vídeo próprio ou com licença de uso; textos curtos aparecendo em momentos marcados.
+- [ ] Versão leve e vertical para o celular, com uma imagem de capa enquanto carrega.
+- [ ] Para quem pede movimento reduzido, ou se o vídeo falhar: imagens paradas com o mesmo conteúdo.
+- [ ] Preço, contato e botão principal fora do vídeo, visíveis sem precisar assistir.
+- [ ] Testado num celular de verdade, com internet móvel.
+- Ferramenta: [scroll-video](https://github.com/matheusmongarde/scroll-video), de Matheus Mongarde, skill para Claude Code com licença MIT (usa `ffmpeg` e Node 18+). É de terceiros: leia o que ela executa antes de instalar.
+
 **Painel ou sistema com dados**
 - [ ] Título simples no topo, sem faixa de boas-vindas; a data ou o período ao lado.
 - [ ] As ações principais (por exemplo, depositar, sacar, transferir) juntas e perto do que afetam.
