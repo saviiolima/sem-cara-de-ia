@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.22.0] - 2026-12-23
+
+- Prompt: escrever a frase do que a página oferece antes de desenhar; tamanhos e contraste conforme o público; conferência em 360px com rede e processador limitados.
+- `OPCOES.md`: a mesma ideia nos títulos de abertura e na lista de antes de entregar.
+
 ## [1.21.0] - 2026-12-23
 
 - `OPCOES.md`: opção "Vídeo que anda com o scroll", com quando usar, cuidados e a skill scroll-video como referência.

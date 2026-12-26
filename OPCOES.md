@@ -236,6 +236,8 @@ Para quem quer descobrir uma estética. Foram pensados para pôsteres e peças g
 
 ## 6. Títulos de abertura
 
+**Primeiro a frase:** diga em uma linha o que o site oferece e para quem (por exemplo, "Barba feita com hora marcada, sem fila, no centro"). Se não couber, decida isso antes de pensar no visual.
+
 Receita para a capa de um site com foto, em seis passos:
 1. Imagem em tela cheia.
 2. Título gigante, de ponta a ponta.
@@ -275,6 +277,8 @@ Para sites públicos. O agente consegue conferir grande parte do primeiro bloco 
 **Antes de entregar: limpeza**
 - [ ] Sem rastros de IA no código e na tela: comentários "gerado por", `lorem ipsum`, textos e e-mails de exemplo, links `#`, placeholders.
 - [ ] Testado em celular, tablet e computador, e em mais de um navegador.
+- [ ] Testado em condição ruim: tela de 360px com a rede limitada a 4G lento; o título e o botão principal aparecem logo.
+- [ ] Letra, botões e contraste conforme o público: maiores para pessoas idosas ou para uso na rua.
 
 **Depois de publicar**
 - [ ] Cadastrar no Google Search Console, verificar o site e enviar o mapa do site.

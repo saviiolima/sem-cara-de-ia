@@ -29,6 +29,7 @@ Leia, nesta ordem: PADRAO-VISUAL.md, CLAUDE.md ou AGENTS.md, os tokens e os comp
 - Formas de entrar (se houver login): [Google, Apple, Microsoft, GitHub, telefone, e-mail ou outra; escolha as que o produto vai usar]
 
 2) IDENTIDADE VISUAL (decida e registre no PADRAO-VISUAL.md)
+- Frase primeiro: antes de desenhar a página de abertura, escreva em uma frase o que ela oferece e para quem. Se não couber numa frase, o problema é de conteúdo, não de layout: resolva comigo antes. Em projeto que já existe, só aponte o problema; não troque o texto sem o meu OK.
 - Cor de destaque: UMA. Aparece só no elemento principal de cada tela; o resto é neutro. Se eu escolher uma paleta 60/30/10, a base e a secundária fazem o papel dos neutros.
 - Se eu não escolher paleta, menu ou acabamentos, sugira 2 ou 3 opções que combinem com o assunto do produto, com a sua recomendação.
 - Se eu disser uma cor que quero usar, ela é a PRINCIPAL. Derive as outras em HSB e me mostre as quatro, com o contraste de cada par:
@@ -187,6 +188,7 @@ Só se aplica se o produto tiver servidor, banco de dados, login, pagamento ou e
 - Texto corrido de 16px; nada abaixo de 12px.
 - Contraste AA nos dois temas (4,5:1 no texto normal; 3:1 no texto grande e nos componentes).
 - Alvo de toque de 44px (aumente com padding ou pseudo-elemento, sem mudar o visual).
+- Tamanho conforme o público do briefing: os valores acima são o piso. Para pessoas idosas, baixa visão, pressa ou uso na rua, ao sol, suba: texto de 18 a 20px, alvo de toque de 48 a 56px e contraste de 7:1 no texto. Diga qual público usou para decidir.
 - Funciona em 360px de largura, sem rolagem horizontal da página.
 - Foco visível em todo elemento interativo. Clicável é <button> ou <a>, nunca <div> com onClick.
 - Imagens com alt, largura e altura definidas.
@@ -275,6 +277,7 @@ Só se aplica se o produto tiver servidor, banco de dados, login, pagamento ou e
 - Site público: cada página com título, descrição e imagem de compartilhamento próprios, um só H1, imagens leves com tamanho reservado (nada pulando na tela), sem noindex esquecido, sem rastros de IA (lorem ipsum, comentários "gerado por", textos de exemplo) e funcionando no celular (a lista completa, com sitemap, robots, dados estruturados e Search Console, está no OPCOES.md).
 - App nativo: o verificador cobre pouco (ele lê estilos web). Diga isso e confira no simulador ou no aparelho: áreas seguras, texto grande, modo escuro, voltar e sem internet. Se não puder abrir o simulador, escreva "não testei no aparelho".
 - Com navegador disponível: confira 360, 768 e 1280px, nos modos claro e escuro. Procure rolagem horizontal, texto pequeno, contraste baixo, alvo de toque abaixo de 44px, imagem sem dimensão e mais de um elemento em destaque cheio por tela.
+- Condição ruim: em 360px, limite a rede (4G lento) e o processador nas ferramentas do navegador e recarregue. O título e a ação principal aparecem logo? Algo pula na tela? Dá para tocar antes de tudo carregar? Se não testou assim, escreva "não testei em conexão lenta".
 - Perguntas finais: dá para reconhecer o produto só pelo visual? A ação principal aparece sem rolar em 360x640? No celular, com o teclado aberto, dá para terminar a tarefa? Algo só funciona com mouse? Se não houver aparelho real, diga que testou só pela simulação. O modo escuro foi desenhado ou só invertido? Telas de assuntos diferentes têm formatos diferentes?
 - Só diga que terminou depois de corrigir o que apareceu e repetir a conferência.
 
