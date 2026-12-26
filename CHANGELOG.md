@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.23.0] - 2026-12-26
+
+- `starter/PRD.md`: novo modelo, preenchido antes das telas no modo criar (curto ou opcional em site simples).
+- Prompt e `starter/CLAUDE-trecho.md`: ritmo de trabalho (uma funcionalidade por vez, plano e OK, não inventar tabela, campo ou rota, build, testes, conferência e commit).
+- Prompt, passo 5.14: depois de publicar, logs, volta de versão e alerta de gasto.
+
 ## [1.22.0] - 2026-12-23
 
 - Prompt: escrever a frase do que a página oferece antes de desenhar; tamanhos e contraste conforme o público; conferência em 360px com rede e processador limitados.

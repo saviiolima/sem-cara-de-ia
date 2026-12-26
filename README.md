@@ -33,6 +33,7 @@ Você não precisa entender de código para usar. Escolha o que quer fazer:
 - Com o prompt colado: "Siga o prompt e crie o site do meu projeto."
 
 **O que o agente vai perguntar** (responda em frases simples):
+- Em projeto novo, o que vai ser construído: ele propõe um documento curto (PRD) com o problema, a primeira versão e como saber se deu certo. Site simples pode pular.
 - Sobre o que é o site. Ex.: "É o site de um escritório de arquitetura em Belo Horizonte."
 - O que ele precisa gerar. Ex.: "Pedidos de orçamento."
 - Em que momento está quem chega. Ex.: "Ainda está conhecendo e comparando."
@@ -132,6 +133,7 @@ Em vez de colar o prompt, instale uma vez e use sempre. No Claude Code:
 | [`PROMPT.md`](./PROMPT.md) | O prompt completo: briefing, identidade visual, tokens, layout, componentes, mínimos, Plano B, sinais de interface genérica, registro, conferência e auditoria. |
 | [`OPCOES.md`](./OPCOES.md) | Cardápio por assunto do site: 15 paletas 60/30/10, menu, movimento e detalhes de acabamento, para escolher. |
 | [`skills/sem-cara-de-ia/SKILL.md`](./skills/sem-cara-de-ia/SKILL.md) | A skill do Claude Code. Só aponta para os outros arquivos, sem duplicar. |
+| [`starter/PRD.md`](./starter/PRD.md) | Modelo do documento que se preenche antes das telas: problema, perfis, versão 1, dados e como saber se deu certo. |
 | [`starter/estilo-base.css`](./starter/estilo-base.css) | Tokens iniciais: espaçamento, raios, tipografia, cores por papel, sombras, camadas e movimento. Tema claro, escuro e `prefers-reduced-motion`. |
 | [`starter/PADRAO-VISUAL.md`](./starter/PADRAO-VISUAL.md) | Modelo do arquivo que o agente mantém no seu projeto, para o próximo agente seguir o mesmo sistema. |
 | [`starter/CLAUDE-trecho.md`](./starter/CLAUDE-trecho.md) | Trecho curto para o `CLAUDE.md` ou `AGENTS.md`, que reforça as regras em toda sessão. |
@@ -147,6 +149,8 @@ Em vez de colar o prompt, instale uma vez e use sempre. No Claude Code:
 - **Bastidores**: para quem tem servidor, login, dados ou pagamento: o que perguntar, mínimos de segurança em linguagem simples, opções por necessidade e um verificador que acha segredos escritos no código.
 - **Fontes**: pares por assunto, onde encontrar (Google Fonts e outras), como escolher e como carregar sem a página pular.
 - **Celular e app**: zona do polegar, áreas seguras, teclado e toque na web; webapp instalável (PWA); e regras gerais de app nativo (iPhone e Android).
+- **Ritmo de trabalho**: uma funcionalidade por vez, com plano e seu OK, sem inventar tabela, campo ou rota, e com build, testes e commit no fim.
+- **Depois de publicar** (com servidor): onde ver os logs, como voltar de versão e alerta de gasto.
 - **Mínimos**: texto de 16px, contraste AA, alvo de toque de 44px, 360px sem rolagem horizontal, foco visível e `prefers-reduced-motion`.
 
 ## Plano B: "se X não der certo, faça Y"
@@ -180,7 +184,7 @@ node scripts/checar-estilo.mjs ./meu-projeto --ignorar=legado,vendor
 
 ## Estado do projeto
 
-É a v1.22 e **ainda precisa de uso real em mais projetos**. Se algo falhar, ficar ambíguo ou faltar um caso no Plano B, abra uma issue contando o que aconteceu: é assim que ele melhora.
+É a v1.23 e **ainda precisa de uso real em mais projetos**. Se algo falhar, ficar ambíguo ou faltar um caso no Plano B, abra uma issue contando o que aconteceu: é assim que ele melhora.
 
 ## Licença
 

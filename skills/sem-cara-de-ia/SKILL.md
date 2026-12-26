@@ -12,7 +12,7 @@ Esta skill aplica o padrão do repositório sem-cara-de-ia. Os arquivos moram na
 
 1. Leia `${CLAUDE_PLUGIN_ROOT}/PROMPT.md`. O bloco de texto dentro dele são as instruções do projeto: siga-as passo a passo, com as etapas, o Plano B e as regras gerais.
 2. Decida o modo pelo argumento (`$ARGUMENTS`) ou pelo pedido da pessoa:
-   - **criar** (projeto novo ou tela nova): comece pelo passo 0 e pelo briefing (passo 1).
+   - **criar** (projeto novo ou tela nova): comece pelo passo 0 e pelo briefing (passo 1). Em projeto novo, proponha o PRD antes das telas, pelo modelo `${CLAUDE_PLUGIN_ROOT}/starter/PRD.md`; para site simples ele é curto ou opcional.
    - **auditar** (projeto que já existe): vá ao passo 11, que começa pelo norte.
    - **conferir** (só verificar, sem mudar nada): pule o resto e siga a seção "Modo conferir" abaixo.
    - Se não ficar claro qual dos três a pessoa quer, pergunte em uma linha: criar do zero, melhorar um projeto que já existe ou só conferir.

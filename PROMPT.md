@@ -5,7 +5,7 @@ Preencha só o **briefing** (passo 1). O resto vale para qualquer projeto.
 Projeto que já existe? Vá direto ao passo 11.
 Quer escolher paleta, menu e acabamentos conforme o assunto do seu site? Veja o [`OPCOES.md`](./OPCOES.md).
 
-Arquivos de apoio: `starter/estilo-base.css` (tokens) e `scripts/checar-estilo.mjs` (verificador).
+Arquivos de apoio: `starter/PRD.md` (o que construir), `starter/estilo-base.css` (tokens) e `scripts/checar-estilo.mjs` (verificador).
 
 ---
 
@@ -16,7 +16,7 @@ INSTALAR COMO PLUGIN (pergunte sempre, antes de começar)
 Pergunte se eu quero instalar este kit como plugin do Claude Code, para não precisar colar o prompt toda vez. Se eu disser que sim, mostre estes passos e espere eu avisar que terminei: 1) /plugin marketplace add saviiolima/sem-cara-de-ia; 2) /plugin install sem-cara-de-ia@sem-cara-de-ia; 3) /reload-plugins; 4) chamar /sem-cara-de-ia:sem-cara-de-ia. Se eu disser que não, siga em frente sem insistir. Pule esta pergunta se a skill sem-cara-de-ia já estiver instalada ou se você já estiver rodando por ela.
 
 0) RESPEITE O QUE JÁ EXISTE
-Leia, nesta ordem: PADRAO-VISUAL.md, CLAUDE.md ou AGENTS.md, os tokens e os componentes de UI que o código já tem. O que existe tem prioridade sobre este prompt: reaproveite os nomes e nunca crie um segundo sistema de estilo ao lado do primeiro. Se houver divergência, registre no PADRAO-VISUAL.md.
+Leia, nesta ordem: PRD.md (se houver), PADRAO-VISUAL.md, CLAUDE.md ou AGENTS.md, os tokens e os componentes de UI que o código já tem. O que existe tem prioridade sobre este prompt: reaproveite os nomes e nunca crie um segundo sistema de estilo ao lado do primeiro. Se houver divergência, registre no PADRAO-VISUAL.md.
 
 1) BRIEFING (eu preencho; se faltar algo, faça UMA pergunta com todos os itens juntos e uma sugestão para cada)
 - Produto: [o que é, numa frase]
@@ -27,6 +27,7 @@ Leia, nesta ordem: PADRAO-VISUAL.md, CLAUDE.md ou AGENTS.md, os tokens e os comp
 - Dados reais disponíveis: [números, textos e imagens que existem de verdade; o que não existir não se inventa]
 - Servidor e dados (se houver): [precisa de login, banco de dados, pagamento, envio de e-mail ou arquivos enviados? onde vai hospedar? já existe servidor?]
 - Formas de entrar (se houver login): [Google, Apple, Microsoft, GitHub, telefone, e-mail ou outra; escolha as que o produto vai usar]
+- PRD, antes das telas (projeto novo): proponha preencher o PRD.md na raiz (modelo em starter/PRD.md): problema, perfis, versão 1 com "pronta quando...", o que fica fora, dados (quem lê e quem escreve; há dados pessoais ou de crianças?) e como saber se deu certo. Não repita o que este briefing já pergunta. Para site simples, faça a versão curta (problema, versão 1 e como saber se deu certo) ou pule, se eu preferir. Mostre o PRD e espere meu OK. O que eu não souber fica "a definir"; não invente.
 
 2) IDENTIDADE VISUAL (decida e registre no PADRAO-VISUAL.md)
 - Frase primeiro: antes de desenhar a página de abertura, escreva em uma frase o que ela oferece e para quem. Se não couber numa frase, o problema é de conteúdo, não de layout: resolva comigo antes. Em projeto que já existe, só aponte o problema; não troque o texto sem o meu OK.
@@ -182,6 +183,7 @@ Só se aplica se o produto tiver servidor, banco de dados, login, pagamento ou e
 - Arquivos enviados: confira tipo e tamanho, guarde em armazenamento próprio ou fora da pasta pública e nunca execute o que foi enviado.
 - Dados pessoais (LGPD): colete só o necessário, diga para quê e ofereça um caminho para a pessoa pedir exclusão. Se o produto lida com dado sensível, diga que vale a revisão de quem entende de lei.
 - Dependências: poucas, de fonte conhecida, com versão fixa e atualizações de segurança em dia.
+- Depois de publicar: me diga onde ver os logs e como voltar para a versão anterior (atenção: voltar o código não desfaz mudanças no banco) e me ajude a ligar alerta de gasto em cada serviço pago. O que só dá para fazer no painel do serviço, me passe o passo a passo e não diga que está ligado sem eu confirmar.
 - No fim, diga o que você NÃO conseguiu conferir. O verificador só lê texto e isto não substitui uma revisão de segurança.
 
 6) MÍNIMOS
@@ -269,7 +271,7 @@ Só se aplica se o produto tiver servidor, banco de dados, login, pagamento ou e
 
 9) REGISTRO
 - Crie (ou atualize) o PADRAO-VISUAL.md na raiz com: briefing, identidade visual, tokens, cabeçalho padrão, o elemento central de cada tela (com o porquê), exceções justificadas e o Plano B (passo 7). O próximo agente deve seguir o sistema sem nova explicação.
-- No CLAUDE.md, acrescente: "## Padrão visual. Leia e siga o PADRAO-VISUAL.md. Use só os tokens de espaçamento, raios, tipografia e cores por papel. Proibidos valores arbitrários, controles nativos sem estilo e os sinais de interface genérica listados lá. Em caso de dúvida, siga o Plano B; se não resolver, pergunte antes."
+- No CLAUDE.md, acrescente: "## Padrão visual. Leia e siga o PADRAO-VISUAL.md. Use só os tokens de espaçamento, raios, tipografia e cores por papel. Proibidos valores arbitrários, controles nativos sem estilo e os sinais de interface genérica listados lá. Em caso de dúvida, siga o Plano B; se não resolver, pergunte antes." Acrescente também o "## Ritmo de trabalho" do starter/CLAUDE-trecho.md.
 
 10) CONFERÊNCIA (em toda tarefa que mexe em tela)
 - Crie um verificador simples, sem dependências externas, que acuse os itens de código do passo 8 e rode junto com o build e o lint. ERRO bloqueia; AVISO pede conserto ou um comentário "exceção: motivo". (Pode usar scripts/checar-estilo.mjs deste repositório.)
@@ -288,6 +290,11 @@ a) Faça o passo 0 e a conferência do passo 10.
 b) Liste os problemas por gravidade: primeiro segredo escrito no código (mostre no topo e peça para trocar a chave), depois o que quebra o uso (estouro em 360px, contraste, controles nativos, foco), depois a consistência (valores fora da escala, tokens), por último a estética.
 c) Mostre o relatório, dizendo para cada achado se ele atrapalha o norte, e espere meu OK antes de mudanças grandes de layout.
 d) Corrija de baixo para cima: tokens, depois componentes compartilhados, depois as telas. Repita a conferência.
+
+RITMO DE TRABALHO (ao construir funcionalidades)
+- Uma funcionalidade por vez: mostre o plano e espere meu OK antes de começar. Retoque pequeno de visual não precisa de plano.
+- Se faltar informação, pergunte. Não invente tabela, campo nem rota.
+- Ao terminar cada uma: rode o build e os testes (se houver permissões, inclua a tentativa de acesso sem permissão, que tem de ser negada), diga como conferir na tela e faça o commit. Push só se eu pedir. Se o build ou um teste falhar, não faça o commit. Se o projeto não tiver testes ou git, diga isso; não diga que rodou o que não rodou.
 
 REGRAS GERAIS
 - Responda e escreva relatórios em português do Brasil.
