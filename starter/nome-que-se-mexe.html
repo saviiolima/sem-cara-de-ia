@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nome que se mexe</title>
+<!--
+  Exemplo da opção "Nome que se mexe" do OPCOES.md. Licença MIT: pode copiar.
+  Cada letra balança como uma placa pendurada e para um pouco torta. Sem biblioteca.
+  Troque o nome, a letra e as cores pelas da sua marca. Não use em texto de leitura.
+-->
+<style>
+  :root {
+    --fundo: #F3E7D3;
+    --tinta: #3A1D2A;
+    --marca: #B8321C;
+    --espaco-24: 24px;
+    --espaco-32: 32px;
+    --texto-20: 20px;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100dvh;
+    display: grid;
+    place-content: center;
+    gap: var(--espaco-32);
+    padding: var(--espaco-24);
+    overflow-x: clip;
+    background: var(--fundo);
+    color: var(--tinta);
+    font: 500 var(--texto-20)/1.5 system-ui, sans-serif;
+    text-align: center;
+  }
+  /* exceção: tamanho de letreiro, cresce com a tela */
+  .nome { font-size: clamp(56px, 16vw, 208px); font-weight: 900; line-height: 1; color: var(--marca); }
+  .palavra { display: inline-block; white-space: nowrap; }
+  /* a folga lateral impede que uma letra tape a outra no balanço */
+  .letra { display: inline-block; margin-inline: .05em; transform-origin: 50% 35%; }
+  .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<h1 class="nome">Seu nome</h1>
+<p>Toque nas letras.</p>
+
+<script type="module">
+  // Ângulo em que cada letra para, em graus. Mude aqui para entortar mais ou menos.
+  const REPOUSO = [-6, 4, -4, 6, -3, 5];
+  const DURACAO = 1600; // em milissegundos; depois disso, tudo para
+  const nome = document.querySelector('.nome');
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Separa em letras. O leitor de tela continua lendo o nome inteiro.
+  const texto = nome.textContent.normalize('NFC').trim();
+  const inteiro = Object.assign(document.createElement('span'), { className: 'so-leitor', textContent: texto });
+  const visual = document.createElement('span');
+  visual.setAttribute('aria-hidden', 'true');
+  const letras = [];
+  texto.split(/\s+/).forEach((palavra, i) => {
+    if (i) visual.append(' ');
+    const caixa = Object.assign(document.createElement('span'), { className: 'palavra' });
+    for (const sinal of palavra) {
+      const letra = Object.assign(document.createElement('span'), { className: 'letra', textContent: sinal });
+      letra.style.transform = `rotate(${REPOUSO[letras.length % REPOUSO.length]}deg)`;
+      letras.push(letra);
+      caixa.append(letra);
+    }
+    visual.append(caixa);
+  });
+  nome.replaceChildren(inteiro, visual);
+
+  // Balanço de pêndulo: começa forte e vai perdendo força até o ângulo de repouso.
+  function balanca(letra, forca, espera = 0) {
+    if (calmo.matches) return;
+    const fim = REPOUSO[letras.indexOf(letra) % REPOUSO.length];
+    const quadros = Array.from({ length: 33 }, (_, q) => {
+      const t = q / 32;
+      const giro = fim + forca * (1 - t) ** 2 * Math.sin(t * Math.PI * 6);
+      return { transform: `rotate(${giro.toFixed(2)}deg)` };
+    });
+    letra.getAnimations().forEach((a) => a.cancel());
+    letra.animate(quadros, { duration: DURACAO, delay: espera });
+  }
+  // Todas vão para o mesmo lado, uma logo depois da outra, para não se chocarem.
+  const todas = () => letras.forEach((letra, i) => balanca(letra, 24, i * 45));
+
+  todas();
+  nome.addEventListener('click', todas);
+  letras.forEach((letra) => letra.addEventListener('pointerenter', (e) => {
+    if (e.pointerType === 'mouse') balanca(letra, 20);
+  }));
+</script>
+</body>
+</html>

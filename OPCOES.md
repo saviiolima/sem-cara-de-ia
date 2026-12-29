@@ -116,6 +116,16 @@ Cada campo a mais é um motivo para desistir. Em vez do formulário longo de sem
 - Em qualquer um: diga o que acontece depois ("respondemos em até 1 dia útil") e confirme o envio na tela. Quem escolheu a mensagem pronta precisa saber que ainda falta apertar enviar no aplicativo.
 - Dá para **medir**: compare quantas pessoas chegam ao contato antes e depois da troca, no mesmo período. Não prometa um percentual antes de medir no seu site.
 
+**Nome que se mexe** (um efeito forte; no máximo um por página)
+
+As letras do nome da marca balançam quando a página abre e param um pouco tortas. Vale para marca descontraída, com nome curto: cafeteria, estúdio, festa, produto infantil. Não combina com assunto que pede calma, como saúde, direito e dinheiro.
+- [ ] Só no nome da marca, na abertura. Nunca em texto de leitura, menu ou botão.
+- [ ] Balança ao abrir e para sozinho em até 5 segundos. Volta a mexer com o toque ou o mouse.
+- [ ] O nome continua legível parado, no meio do movimento e se o efeito falhar.
+- [ ] Parado para quem pediu menos movimento (`prefers-reduced-motion`), e lido inteiro pelo leitor de tela, não letra por letra.
+- [ ] Sem biblioteca pesada: poucas linhas de código resolvem.
+- Exemplo pronto para adaptar: [`starter/nome-que-se-mexe.html`](./starter/nome-que-se-mexe.html). Mude o jeito de mexer conforme o assunto (pular, escorrer, inclinar); se todo site usar o mesmo balanço, ele vira a nova cara de IA.
+
 **Vídeo que anda com o scroll** (um efeito forte; no máximo um por página)
 
 O vídeo fica preso na tela e avança conforme a pessoa rola. Vale quando ele mostra o que o texto não mostra: o tour de um imóvel, um carro, um produto físico girando.

@@ -135,6 +135,7 @@ Em vez de colar o prompt, instale uma vez e use sempre. No Claude Code:
 | [`skills/sem-cara-de-ia/SKILL.md`](./skills/sem-cara-de-ia/SKILL.md) | A skill do Claude Code. Só aponta para os outros arquivos, sem duplicar. |
 | [`starter/PRD.md`](./starter/PRD.md) | Modelo do documento que se preenche antes das telas: problema, perfis, versão 1, dados e como saber se deu certo. |
 | [`starter/estilo-base.css`](./starter/estilo-base.css) | Tokens iniciais: espaçamento, raios, tipografia, cores por papel, sombras, camadas e movimento. Tema claro, escuro e `prefers-reduced-motion`. |
+| [`starter/nome-que-se-mexe.html`](./starter/nome-que-se-mexe.html) | Exemplo da opção "Nome que se mexe": as letras da marca balançam na abertura e param sozinhas. |
 | [`starter/PADRAO-VISUAL.md`](./starter/PADRAO-VISUAL.md) | Modelo do arquivo que o agente mantém no seu projeto, para o próximo agente seguir o mesmo sistema. |
 | [`starter/CLAUDE-trecho.md`](./starter/CLAUDE-trecho.md) | Trecho curto para o `CLAUDE.md` ou `AGENTS.md`, que reforça as regras em toda sessão. |
 | [`scripts/checar-estilo.mjs`](./scripts/checar-estilo.mjs) | Verificador estático, sem dependências. Só lê arquivos (não escreve, não usa rede). |

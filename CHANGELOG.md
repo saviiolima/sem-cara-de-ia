@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.24.0] - 2026-12-28
+
+- `OPCOES.md`: opção "Nome que se mexe", com quando usar e os cuidados.
+- `starter/nome-que-se-mexe.html`: exemplo em um arquivo só, sem biblioteca.
+
 ## [1.23.0] - 2026-12-26
 
 - `starter/PRD.md`: novo modelo, preenchido antes das telas no modo criar (curto ou opcional em site simples).
