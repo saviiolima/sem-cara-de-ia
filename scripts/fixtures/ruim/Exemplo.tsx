@@ -9,6 +9,7 @@ export function Card() {
         <option>a</option>
       </select>
       <input type="date" />
+      <button className="outline-none">Salvar</button>
       <img src="/a.png" />
     </div>
   );

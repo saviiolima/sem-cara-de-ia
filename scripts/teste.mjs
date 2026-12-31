@@ -41,6 +41,8 @@ for (const [regra, trecho] of [
   ["raio-fora-da-escala", "1.25rem"],
 ]) ok(rel.achados.some((a) => a.regra === regra && a.msg.includes(trecho)), `${regra}: ${trecho.trim()}`);
 ok(rel.achados.some((a) => a.regra === "div-clicavel" && a.arquivo === "pagina.html"), "div-clicavel: onclick em HTML puro");
+ok(rel.achados.some((a) => a.regra === "foco-removido" && a.arquivo === "Exemplo.tsx" && a.nivel === "AVISO"),
+  "foco-removido: outline-none sem substituto no Tailwind");
 
 const bom = rodar("bom");
 ok(bom.status === 0, "fixture boa sai com código 0");
