@@ -270,8 +270,8 @@ function varrerArquivo(caminho, rel) {
     if (parseInt(m[1], 10) > Z_MAX) A("ERRO", "z-index", l, `z-index: ${m[1]}`, "use a escala de camadas (40/50/100/200)");
   });
 
-  if (!/focus-visible|focus:ring|focus-visible:/.test(texto)) {
-    achar(/(?<![\w-])outline\s*:\s*(?:none|0)\b/g, (m, l) =>
+  if (!/focus-visible|focus:ring/.test(texto)) {
+    achar(/(?<![\w-])outline(?:\s*:\s*(?:none|0)\b|-none(?![\w-]))/g, (m, l) =>
       A("AVISO", "foco-removido", l, "outline removido sem substituto de foco", "defina um estilo em :focus-visible"));
   }
 

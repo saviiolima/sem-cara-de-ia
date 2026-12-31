@@ -6,3 +6,4 @@ export const C = () => <img onError={() => falhou()} alt="Logo" width={24} heigh
 export const D = () => <div render={<button onClick={abrir} />} />;
 // exceção: lista longa, o nativo é mais acessível aqui
 export const E = () => <select />;
+export const F = () => <button className="outline-none-extra meu-outline-none">Salvar</button>;
